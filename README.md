@@ -20,7 +20,7 @@ User -> Foundry agent (gpt-4.1-mini) -> OpenAPI tool -> Managed online endpoint 
 
 The diagram below shows the workflow of the project. 
 
-<img width="4183" height="1377" alt="AI Project#1 - Doc Intel AWS v2 - PreTraining-Workflow" src="https://github.com/user-attachments/assets/8fb7143a-6b8a-4bad-beb4-b87b107d93a3" />
+<img alt="AI Project#1 - Doc Intel AWS v2 - PreTraining-Workflow" src="docs/workflow.png">
 
 Builds the word vocabulary from the rows and trains the 4-layer transformer from random weights (3.2M
 parameters, 4000 steps, ~77 s on the T4), the checkpoint is registered and served on a CPU
